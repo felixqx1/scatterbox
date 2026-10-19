@@ -30,7 +30,7 @@
                 </span>
             </span>
             <br/>
-            <span class="text-2xl" > With 6 years(i have less expience in some langs then others Java and C#) of experience and I want to help you build amazing things!</span>
+            <span class="text-2xl" > With 6 years(i have less expience in Java and C#) of experience and I want to help you build amazing things!</span>
             </div>
             <div class="justify-center gap-4 mt-8 flex">
             <a href="https://github.com/felixqx1" target="_blank" rel="noopener noreferrer">
